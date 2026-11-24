@@ -1,0 +1,404 @@
+{
+  "ok": true,
+  "page": {
+    "n": 0,
+    "width": 595.28,
+    "height": 793.7,
+    "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=0",
+    "lines": [
+      {
+        "text": "RESEARCH",
+        "x0": 60.72,
+        "y0": 92.96,
+        "x1": 132.12,
+        "y1": 105.96
+      },
+      {
+        "text": "Open Access",
+        "x0": 461.42,
+        "y0": 92.96,
+        "x1": 534.5,
+        "y1": 105.96
+      },
+      {
+        "text": "Long-read transcriptome sequencing",
+        "x0": 56.69,
+        "y0": 122.92,
+        "x1": 411.05,
+        "y1": 146.32
+      },
+      {
+        "text": "reveals abundant promoter diversity in",
+        "x0": 56.69,
+        "y0": 148.94,
+        "x1": 430.53,
+        "y1": 172.34
+      },
+      {
+        "text": "distinct molecular subtypes of gastric",
+        "x0": 56.69,
+        "y0": 174.91,
+        "x1": 415.01,
+        "y1": 198.3
+      },
+      {
+        "text": "cancer",
+        "x0": 56.69,
+        "y0": 200.93,
+        "x1": 119.32,
+        "y1": 224.32
+      },
+      {
+        "text": "Kie Kyon Huang1, Jiawen Huang1, Jeanie Kar Leng Wu1, Minghui Lee1, Su Ting Tay1, Vikrant Kumar1,",
+        "x0": 56.69,
+        "y0": 232.25,
+        "x1": 474.44,
+        "y1": 245.42
+      },
+      {
+        "text": "Kalpana Ramnarayanan1, Nisha Padmanabhan1, Chang Xu1, Angie Lay Keng Tan1, Charlene Chan2,",
+        "x0": 56.69,
+        "y0": 246.26,
+        "x1": 467.64,
+        "y1": 259.42
+      },
+      {
+        "text": "Dennis Kappei2,3, Jonathan Göke4 and Patrick Tan1,2,4,5*",
+        "x0": 56.69,
+        "y0": 257.83,
+        "x1": 286.69,
+        "y1": 273.43
+      },
+      {
+        "text": "* Correspondence: gmstanp@duke-",
+        "x0": 56.69,
+        "y0": 298.36,
+        "x1": 163.37,
+        "y1": 305.86
+      },
+      {
+        "text": "nus.edu.sg",
+        "x0": 56.69,
+        "y0": 307.38,
+        "x1": 88.13,
+        "y1": 314.88
+      },
+      {
+        "text": "1Programme in Cancer and Stem",
+        "x0": 56.69,
+        "y0": 314.74,
+        "x1": 156.72,
+        "y1": 323.83
+      },
+      {
+        "text": "Cell Biology, Duke-NUS Medical",
+        "x0": 56.69,
+        "y0": 325.35,
+        "x1": 151.58,
+        "y1": 332.85
+      },
+      {
+        "text": "School, 8 College Road, Singapore",
+        "x0": 56.69,
+        "y0": 334.36,
+        "x1": 160.03,
+        "y1": 341.86
+      },
+      {
+        "text": "169857, Singapore",
+        "x0": 56.69,
+        "y0": 343.38,
+        "x1": 112.05,
+        "y1": 350.88
+      },
+      {
+        "text": "2Cancer Science Institute of",
+        "x0": 56.69,
+        "y0": 350.74,
+        "x1": 139.61,
+        "y1": 359.83
+      },
+      {
+        "text": "Singapore, National University of",
+        "x0": 56.69,
+        "y0": 361.35,
+        "x1": 154.98,
+        "y1": 368.85
+      },
+      {
+        "text": "Singapore, Singapore 117599,",
+        "x0": 56.69,
+        "y0": 370.36,
+        "x1": 145.77,
+        "y1": 377.86
+      },
+      {
+        "text": "Singapore",
+        "x0": 56.69,
+        "y0": 379.38,
+        "x1": 86.89,
+        "y1": 386.88
+      },
+      {
+        "text": "Full list of author information is",
+        "x0": 56.69,
+        "y0": 388.33,
+        "x1": 151.46,
+        "y1": 395.83
+      },
+      {
+        "text": "available at the end of the article",
+        "x0": 56.69,
+        "y0": 397.35,
+        "x1": 156.74,
+        "y1": 404.85
+      },
+      {
+        "text": "Abstract",
+        "x0": 187.2,
+        "y0": 301.53,
+        "x1": 225.77,
+        "y1": 311.83
+      },
+      {
+        "text": "Background: Deregulated gene expression is a hallmark of cancer; however, most",
+        "x0": 187.2,
+        "y0": 319.79,
+        "x1": 519.96,
+        "y1": 329.79
+      },
+      {
+        "text": "studies to date have analyzed short-read RNA sequencing data with inherent",
+        "x0": 187.2,
+        "y0": 331.75,
+        "x1": 498.07,
+        "y1": 341.75
+      },
+      {
+        "text": "limitations. Here, we combine PacBio long-read isoform sequencing (Iso-Seq) and",
+        "x0": 187.2,
+        "y0": 343.77,
+        "x1": 515.62,
+        "y1": 353.77
+      },
+      {
+        "text": "Illumina paired-end short-read RNA sequencing to comprehensively survey the",
+        "x0": 187.2,
+        "y0": 355.79,
+        "x1": 505.45,
+        "y1": 365.79
+      },
+      {
+        "text": "transcriptome of gastric cancer (GC), a leading cause of global cancer mortality.",
+        "x0": 187.2,
+        "y0": 367.75,
+        "x1": 507.2,
+        "y1": 377.75
+      },
+      {
+        "text": "Results: We performed full-length transcriptome analysis across 10 GC cell lines",
+        "x0": 187.2,
+        "y0": 382.77,
+        "x1": 508.92,
+        "y1": 392.77
+      },
+      {
+        "text": "covering four major GC molecular subtypes (chromosomal unstable, Epstein-Barr",
+        "x0": 187.2,
+        "y0": 394.79,
+        "x1": 512.03,
+        "y1": 404.79
+      },
+      {
+        "text": "positive, genome stable and microsatellite unstable). We identify 60,239 non-",
+        "x0": 187.2,
+        "y0": 406.75,
+        "x1": 497.45,
+        "y1": 416.75
+      },
+      {
+        "text": "redundant full-length transcripts, of which> 66% are novel compared to current",
+        "x0": 187.2,
+        "y0": 418.77,
+        "x1": 511.48,
+        "y1": 428.77
+      },
+      {
+        "text": "transcriptome databases. Novel isoforms are more likely to be cell line and subtype",
+        "x0": 187.2,
+        "y0": 430.79,
+        "x1": 522.69,
+        "y1": 440.79
+      },
+      {
+        "text": "specific, expressed at lower levels with larger number of exons, with longer isoform/",
+        "x0": 187.2,
+        "y0": 442.75,
+        "x1": 527.6,
+        "y1": 452.75
+      },
+      {
+        "text": "coding sequence lengths. Most novel isoforms utilize an alternate first exon, and",
+        "x0": 187.2,
+        "y0": 454.77,
+        "x1": 512,
+        "y1": 464.77
+      },
+      {
+        "text": "compared to other alternative splicing categories, are expressed at higher levels and",
+        "x0": 187.2,
+        "y0": 466.79,
+        "x1": 527.64,
+        "y1": 476.79
+      },
+      {
+        "text": "exhibit higher variability. Collectively, we observe alternate promoter usage in 25% of",
+        "x0": 187.2,
+        "y0": 478.75,
+        "x1": 531.02,
+        "y1": 488.75
+      },
+      {
+        "text": "detected genes, with the majority (84.2%) of known/novel promoter pairs exhibiting",
+        "x0": 187.2,
+        "y0": 490.77,
+        "x1": 527.18,
+        "y1": 500.77
+      },
+      {
+        "text": "potential changes in their coding sequences. Mapping these alternate promoters to",
+        "x0": 187.2,
+        "y0": 502.79,
+        "x1": 525.49,
+        "y1": 512.79
+      },
+      {
+        "text": "TCGA GC samples, we identify several cancer-associated isoforms, including novel",
+        "x0": 187.2,
+        "y0": 514.75,
+        "x1": 516.18,
+        "y1": 524.76
+      },
+      {
+        "text": "variants of oncogenes. Tumor-specific transcript isoforms tend to alter protein coding",
+        "x0": 187.2,
+        "y0": 526.77,
+        "x1": 531.95,
+        "y1": 536.77
+      },
+      {
+        "text": "sequences to a larger extent than other isoforms. Analysis of outcome data suggests",
+        "x0": 187.2,
+        "y0": 538.79,
+        "x1": 528.55,
+        "y1": 548.79
+      },
+      {
+        "text": "that novel isoforms may impart additional prognostic information.",
+        "x0": 187.2,
+        "y0": 550.76,
+        "x1": 453.63,
+        "y1": 560.76
+      },
+      {
+        "text": "Conclusions: Our results provide a rich resource of full-length transcriptome data for",
+        "x0": 187.2,
+        "y0": 565.78,
+        "x1": 530.59,
+        "y1": 575.78
+      },
+      {
+        "text": "deeper studies of GC and other gastrointestinal malignancies.",
+        "x0": 187.2,
+        "y0": 577.8,
+        "x1": 435,
+        "y1": 587.8
+      },
+      {
+        "text": "Keywords: Gastric cancer, Alternative splicing, Alternative promoter, Iso-seq",
+        "x0": 187.2,
+        "y0": 594.75,
+        "x1": 492.61,
+        "y1": 604.75
+      },
+      {
+        "text": "© The Author(s). 2021 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which",
+        "x0": 180.34,
+        "y0": 664.21,
+        "x1": 529.25,
+        "y1": 671.04
+      },
+      {
+        "text": "permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to",
+        "x0": 180.34,
+        "y0": 672.21,
+        "x1": 530,
+        "y1": 679.03
+      },
+      {
+        "text": "the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The",
+        "x0": 180.34,
+        "y0": 680.2,
+        "x1": 520.28,
+        "y1": 687.02
+      },
+      {
+        "text": "images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise",
+        "x0": 180.34,
+        "y0": 688.25,
+        "x1": 534.11,
+        "y1": 695.08
+      },
+      {
+        "text": "in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not",
+        "x0": 180.34,
+        "y0": 696.25,
+        "x1": 524.23,
+        "y1": 703.07
+      },
+      {
+        "text": "permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright",
+        "x0": 180.34,
+        "y0": 704.24,
+        "x1": 521.4,
+        "y1": 711.06
+      },
+      {
+        "text": "holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain",
+        "x0": 180.34,
+        "y0": 712.23,
+        "x1": 520.91,
+        "y1": 719.06
+      },
+      {
+        "text": "Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless",
+        "x0": 180.34,
+        "y0": 720.23,
+        "x1": 523,
+        "y1": 727.05
+      },
+      {
+        "text": "otherwise stated in a credit line to the data.",
+        "x0": 180.34,
+        "y0": 728.22,
+        "x1": 297.87,
+        "y1": 735.04
+      },
+      {
+        "text": "Huang et al. Genome Biology (2021) 22:44",
+        "x0": 56.69,
+        "y0": 34.02,
+        "x1": 214.15,
+        "y1": 42.42
+      },
+      {
+        "text": "https://doi.org/10.1186/s13059-021-02261-x",
+        "x0": 56.69,
+        "y0": 44.22,
+        "x1": 202.62,
+        "y1": 52.22
+      }
+    ],
+    "figures": []
+  }
+}

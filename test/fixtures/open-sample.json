@@ -1,0 +1,477 @@
+{
+  "ok": true,
+  "doc": {
+    "docId": "a1b2c3d4e5f6",
+    "path": "/path/to/paper.pdf",
+    "fileName": "huang2021_genomebiol_gastric_promoter.pdf",
+    "title": "Long-read transcriptome sequencing reveals abundant promoter diversity in distinct molecular subtypes of gastric cancer",
+    "authors": "Kie Kyon Huang",
+    "pageCount": 24,
+    "sizeBytes": 2703750,
+    "openedAt": 1762000000000,
+    "pages": [
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=0"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=1"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=2"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=3"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=4"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=5"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=6"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=7"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=8"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=9"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=10"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=11"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=12"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=13"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=14"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=15"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=16"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=17"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=18"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=19"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=20"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=21"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=22"
+      },
+      {
+        "width": 595.28,
+        "height": 793.7,
+        "imageUrl": "/paper-reader/page-image?docId=a1b2c3d4e5f6&n=23"
+      }
+    ],
+    "outline": [
+      {
+        "title": "Abstract",
+        "page": 0
+      },
+      {
+        "title": "Background",
+        "page": 0
+      },
+      {
+        "title": "Results",
+        "page": 0
+      },
+      {
+        "title": "Conclusions",
+        "page": 0
+      },
+      {
+        "title": "Background",
+        "page": 1
+      },
+      {
+        "title": "Results",
+        "page": 2
+      },
+      {
+        "title": "Landscape of long-read full-length isoforms in GC cell lines",
+        "page": 2
+      },
+      {
+        "title": "Characteristics of long-read novel isoforms",
+        "page": 4
+      },
+      {
+        "title": "Long-read transcriptomes inform analysis of primary GC RNA-seq profiles",
+        "page": 7
+      },
+      {
+        "title": "Clinical outcome associated with alternative promoter usage",
+        "page": 11
+      },
+      {
+        "title": "Discussion",
+        "page": 13
+      },
+      {
+        "title": "Conclusions",
+        "page": 15
+      },
+      {
+        "title": "Methods",
+        "page": 16
+      },
+      {
+        "title": "Cell lines and cell culture",
+        "page": 16
+      },
+      {
+        "title": "TCGA molecular subtype classification",
+        "page": 16
+      },
+      {
+        "title": "PacBio Iso-Seq library preparation and sequencing",
+        "page": 16
+      },
+      {
+        "title": "RNA-seq library preparation and sequencing",
+        "page": 16
+      },
+      {
+        "title": "Sequence processing",
+        "page": 17
+      },
+      {
+        "title": "Rarefaction curve analysis",
+        "page": 17
+      },
+      {
+        "title": "Alternative splicing event and alternative promoter analysis",
+        "page": 18
+      },
+      {
+        "title": "Mass spectrometry proteomics",
+        "page": 18
+      },
+      {
+        "title": "Western blotting",
+        "page": 19
+      },
+      {
+        "title": "5′ RACE",
+        "page": 19
+      },
+      {
+        "title": "MeDIP-sequencing",
+        "page": 20
+      },
+      {
+        "title": "Clinical outcome analysis",
+        "page": 20
+      },
+      {
+        "title": "Bioinformatics workflow and command lines",
+        "page": 20
+      },
+      {
+        "title": "Supplementary Information",
+        "page": 20
+      },
+      {
+        "title": "Acknowledgements",
+        "page": 21
+      },
+      {
+        "title": "Review history",
+        "page": 21
+      },
+      {
+        "title": "Peer review information",
+        "page": 21
+      },
+      {
+        "title": "Authors’ contributions",
+        "page": 21
+      },
+      {
+        "title": "Funding",
+        "page": 21
+      },
+      {
+        "title": "Availability of data and materials",
+        "page": 21
+      },
+      {
+        "title": "Ethics approval and consent to participate",
+        "page": 21
+      },
+      {
+        "title": "Consent for publication",
+        "page": 21
+      },
+      {
+        "title": "Competing interests",
+        "page": 21
+      },
+      {
+        "title": "Author details",
+        "page": 21
+      },
+      {
+        "title": "References",
+        "page": 21
+      },
+      {
+        "title": "Publisher’s Note",
+        "page": 23
+      }
+    ],
+    "figures": [
+      {
+        "id": "fig-1",
+        "page": 2,
+        "label": "Fig. 1",
+        "caption": "Fig. 1 Landscape of long-read transcriptome in gastric cancer cell lines. a Isoform calling algorithm for Iso-seq data. b Types and illustration of identified isoforms. c Breakdown of isoforms identified. d Quality control metric for the predicted isoforms. Compared to high-confidence FSM transcripts, NIC and NNC have similar quality metric. ISM has low percentage of transcripts with CAGE support, suggesting some of these transcripts are due to 5′ degradation. e Number of isoforms per gene. f Number of cell lines per isoforms. g Number of isoforms detected vs number of cell lines profiled. Known FSM transcripts (red) are reaching saturation, while novel transcripts are continually discovered",
+        "kind": "image",
+        "rect": {
+          "x0": 124.61,
+          "y0": 409.83,
+          "x1": 470.63,
+          "y1": 655.26
+        },
+        "imageUrl": "/paper-reader/figure-image?docId=a1b2c3d4e5f6&fig=fig-1"
+      },
+      {
+        "id": "fig-2",
+        "page": 5,
+        "label": "Fig. 2",
+        "caption": "Fig. 2 Characteristics of Iso-seq transcripts. a Examples of alternative splicing (CD44) and alternative promoter (ERBB2) events identified in the Iso-seq data. Exon orders are labeled at the bottom, and overlapping exons are indicated by alphabets. For ERBB2, only overlapping exons are labeled. Novel exons (relative to Gencode annotation) were indicated in black. Protein domain annotation for selected isoforms was shown in the lower panel. b Characteristics of novel (NIC and NNC) and known (FSM) transcripts. NIC and NNC have more exons and longer isoforms and CDS. Novel transcripts can generate novel TSS and TTS. c Novel isoforms are more likely to be target of NMD, expressed at lower level and contain more MHC binding sites than known isoforms",
+        "kind": "image",
+        "rect": {
+          "x0": 124.61,
+          "y0": 96.26,
+          "x1": 470.63,
+          "y1": 396.45
+        },
+        "imageUrl": "/paper-reader/figure-image?docId=a1b2c3d4e5f6&fig=fig-2"
+      },
+      {
+        "id": "fig-3",
+        "page": 6,
+        "label": "Fig. 3",
+        "caption": "Fig. 3 Types of alternative splicing alterations. a Classification of alternative splicing (AS) events using SUPPA. A3—Alternative 3′ Splice Site; A5—Alternative 5′ Splice Site; AF—Alternative First Exon; AL—Alternative Last Exon; MX—Mutually Exclusive Exon; RI—Retained Intron; SE—Skipping Exon. b Alternative promoter sites (AF) is the most common type of splicing events detected and most AF events are found in novel isoforms (NIC or NNC). c Alternative splicing events in novel isoforms are expressed at lower level. Novel AF, AL, and MX show relatively higher expression. d Variability of SE event percent spliced in (PSI) observed across SE types. The highest variation is observed in the AF of novel isoforms. e Gene ontology analysis of the top 500 most variable SE events—genes involved in commonly dysregulated pathways in gastric cancer are also target of alternative splicing/promoter (such as cell adhesion and developmental processes). p value has been adjusted for gene length bias. f Heatmap showing the 50 most variable AS events—most of the most variable AS are AF",
+        "kind": "image",
+        "rect": {
+          "x0": 124.61,
+          "y0": 356.37,
+          "x1": 470.63,
+          "y1": 625.21
+        },
+        "imageUrl": "/paper-reader/figure-image?docId=a1b2c3d4e5f6&fig=fig-3"
+      },
+      {
+        "id": "fig-4",
+        "page": 8,
+        "label": "Fig. 4",
+        "caption": "Fig. 4 Landscape of alternative promoter usage in the Iso-seq data. a Correlation matrix between the detected isoforms from Iso-seq data with the promoter activity estimated from Illumina short-read RNA-seq for isoforms with length less than 2 kb. The highest correlation coefficients are always observed between the predicted promoter activity from the Iso-seq and Illumina data from the same cell line. b Number of identified Iso-seq genes and promoters. Twenty-five percent of all genes have multiple promoters. c Example of known and novel promoters. Promoters are considered known if at least one FSM transcript is initiated from the promoter site, and novel if no FSM transcript is initiated from the promoter site. Gene promoter with the higher average activity is additionally assigned as major promoter and all other promoters for the same gene are assigned as minor promoters. d Assignment of major and minor promoter from short-read RNA-seq data. Novel promoters are often minor promoters. e Schematic representation of the relationship between 5′ UTR, CDs, and 3′ UTR regions. On average, usage of alternative promoters modifies about 22–24% of coding regions. f Example of how alternative promoter usage can modify CDs (PSMB4) and 5′ UTR (MRPL28)",
+        "kind": "image",
+        "rect": {
+          "x0": 124.61,
+          "y0": 96.26,
+          "x1": 470.63,
+          "y1": 427.35
+        },
+        "imageUrl": "/paper-reader/figure-image?docId=a1b2c3d4e5f6&fig=fig-4"
+      },
+      {
+        "id": "fig-5",
+        "page": 10,
+        "label": "Fig. 5",
+        "caption": "Fig. 5 Quantification of Iso-seq transcriptome in TCGA gastric cancer dataset. a T-sne plot of promoter activity in 315 TCGA gastric cancer samples (282 tumors and 33 normal). b Gene ontology analysis of the upregulated promoters in TCGA GC dataset. p value has been adjusted for gene length bias. c Volcano plot showing the log fold change in promoter activity in tumor samples. Novel promoters of several gastric cancer oncogene (FGFR4, MET, and ERBB3) are upregulated in the TCGA dataset (right). In an independent dataset (20 T-N pairs), novel promoters of MET and FGFR4 are also found to be upregulated while novel promoter for ERBB3 is not significantly upregulated. d Altered CDs by promoter activity status. Upregulated promoters have larger CD alteration. e Upper panel shows the gene isoforms initiated from the known and novel promoters of FGFR4, MET, and ERBB3. Lower panel shows the promoter activity and detection frequency in normal samples and TCGA subtypes of gastric cancer. Novel promoters are expressed at a lower level, but exhibited higher upregulation and are expressed in more tumor samples compared to normal samples. f Upper panel shows the protein domains of isoforms initiated from the known and novel promoters of FGFR4, MET, and ERBB3. Lower panel shows the signal peptide prediction in transcripts initiated from known and novel promoter sites, showing loss of signal peptide sequences in the novel isoforms",
+        "kind": "image",
+        "rect": {
+          "x0": 136.46,
+          "y0": 96.26,
+          "x1": 458.94,
+          "y1": 537.45
+        },
+        "imageUrl": "/paper-reader/figure-image?docId=a1b2c3d4e5f6&fig=fig-5"
+      },
+      {
+        "id": "fig-6",
+        "page": 12,
+        "label": "Fig. 6",
+        "caption": "Fig. 6 Clinical outcome associated with alternative promoter usage. a Scatterplot of adjusted p values for genes with known and novel promoters. Examples of prognostic gene (in blue), prognostic known promoter (in green), and prognostic novel promoters (in red) include TFPI, KRT7, and KDM4A, respectively. b Beeswarm plot showing the average correlation between known and novel promoters. There are more prognostic promoters (known or novel) than prognostic genes and prognostic promoters have lower correlation than prognostic genes, suggesting distinct promoters are independently regulated. c Survival plots showing significant association of novel and known promoters of KDM4A, TFPI, and KRT7 with progression-free survival. d Percentages of known and novel promoters that are differentially expressed in prognostic genes, prognostic promoters, and non-prognostic genes. Deregulated expression of genes and isoforms are prognostic of survival. e Boxplots of the shared and private CD percentage in prognostic genes, prognostic promoters, and non-prognostic genes. Prognostic promoters are enriched with promoter-specific CD regions. f Gene structure of the known and novel ARID1A promoters at the transcript and protein level. Survival curve shows the association between the known and novel promoters of ARID1A with progression-free survival in gastric cancer",
+        "kind": "image",
+        "rect": {
+          "x0": 124.61,
+          "y0": 96.26,
+          "x1": 470.63,
+          "y1": 483.99
+        },
+        "imageUrl": "/paper-reader/figure-image?docId=a1b2c3d4e5f6&fig=fig-6"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Abstract",
+        "page": 0,
+        "chars": 1842
+      },
+      {
+        "title": "Background",
+        "page": 1,
+        "chars": 3575
+      },
+      {
+        "title": "Results",
+        "page": 2,
+        "chars": 20000
+      },
+      {
+        "title": "Discussion",
+        "page": 13,
+        "chars": 7759
+      },
+      {
+        "title": "Conclusions",
+        "page": 15,
+        "chars": 696
+      },
+      {
+        "title": "Methods",
+        "page": 16,
+        "chars": 14782
+      },
+      {
+        "title": "Supplementary Information",
+        "page": 20,
+        "chars": 1388
+      },
+      {
+        "title": "Acknowledgements",
+        "page": 21,
+        "chars": 15
+      },
+      {
+        "title": "Review history",
+        "page": 21,
+        "chars": 53
+      },
+      {
+        "title": "Peer review information",
+        "page": 21,
+        "chars": 157
+      },
+      {
+        "title": "Authors’ contributions",
+        "page": 21,
+        "chars": 251
+      },
+      {
+        "title": "Funding",
+        "page": 21,
+        "chars": 471
+      },
+      {
+        "title": "Availability of data and materials",
+        "page": 21,
+        "chars": 354
+      },
+      {
+        "title": "Ethics approval and consent to participate",
+        "page": 21,
+        "chars": 15
+      },
+      {
+        "title": "Consent for publication",
+        "page": 21,
+        "chars": 15
+      },
+      {
+        "title": "Competing interests",
+        "page": 21,
+        "chars": 58
+      },
+      {
+        "title": "Author details",
+        "page": 21,
+        "chars": 518
+      },
+      {
+        "title": "References",
+        "page": 21,
+        "chars": 12849
+      },
+      {
+        "title": "Publisher’s Note",
+        "page": 23,
+        "chars": 118
+      }
+    ],
+    "_cached": false
+  }
+}

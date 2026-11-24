@@ -1,0 +1,7 @@
+# dsh-paper-reader bundle patch: 一个 Host 插件（HTTP 路由 + agent 工具）+ 一个 Client 半屏。
+# id 与 name 都必须是实际包名 dsh-paper-reader：Client 模块 loader id 要等于包名，
+# 写错会出现 "loaded without registering dsh-paper-reader"。
+- insert:
+    - id: dsh-paper-reader
+      name: 'dsh-paper-reader'
+      config: {}
